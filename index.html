@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MarkIt — Privacy Policy</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #fafafa;
+      color: #333;
+      line-height: 1.7;
+      padding: 40px 20px;
+    }
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+      background: #fff;
+      border-radius: 12px;
+      padding: 40px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+    }
+    h1 {
+      font-size: 24px;
+      margin-bottom: 8px;
+      color: #222;
+    }
+    .subtitle {
+      font-size: 13px;
+      color: #999;
+      margin-bottom: 30px;
+    }
+    h2 {
+      font-size: 16px;
+      margin: 28px 0 8px;
+      color: #222;
+      padding-bottom: 4px;
+      border-bottom: 1px solid #f0f0f0;
+    }
+    p, li {
+      font-size: 14px;
+      margin-bottom: 12px;
+    }
+    ul {
+      padding-left: 24px;
+      margin-bottom: 12px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      margin: 12px 0 20px;
+    }
+    th {
+      background: #f5f5f5;
+      text-align: left;
+      padding: 8px 12px;
+      font-weight: 600;
+      border: 1px solid #e0e0e0;
+    }
+    td {
+      padding: 8px 12px;
+      border: 1px solid #e0e0e0;
+      vertical-align: top;
+    }
+    .highlight {
+      background: #fff9c4;
+      padding: 16px 20px;
+      border-radius: 8px;
+      border-left: 4px solid #fdd835;
+      margin: 20px 0;
+      font-weight: 500;
+    }
+    .note {
+      background: #f0f4ff;
+      padding: 12px 16px;
+      border-radius: 8px;
+      border-left: 4px solid #5c7cfa;
+      margin: 12px 0;
+      font-size: 13px;
+    }
+    code {
+      background: #f5f5f5;
+      padding: 1px 5px;
+      border-radius: 3px;
+      font-family: monospace;
+      font-size: 13px;
+    }
+    footer {
+      margin-top: 30px;
+      padding-top: 20px;
+      border-top: 1px solid #eee;
+      font-size: 12px;
+      color: #999;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>MarkIt — Privacy Policy</h1>
+    <p class="subtitle">Last updated: February 22, 2026</p>
+
+    <div class="highlight">
+      <strong>Summary:</strong> MarkIt stores your highlights locally on your device and never collects personal information. If you activate a Pro license, your license key is sent to our payment processor (LemonSqueezy) solely to verify its validity.
+    </div>
+
+    <h2>1. Data We Collect</h2>
+    <p>MarkIt collects no personal information. The only data the extension handles is listed below:</p>
+
+    <table>
+      <tr>
+        <th>Data</th>
+        <th>Who it applies to</th>
+        <th>Where it is stored</th>
+      </tr>
+      <tr>
+        <td>Highlights, notes, and settings you create</td>
+        <td>All users</td>
+        <td>Locally on your device only (<code>chrome.storage.local</code>)</td>
+      </tr>
+      <tr>
+        <td>Pro license key you enter</td>
+        <td>Pro subscribers only</td>
+        <td>Locally on your device; also sent to LemonSqueezy for validation (see Section 4)</td>
+      </tr>
+      <tr>
+        <td>Customer name and email associated with your license</td>
+        <td>Pro subscribers only</td>
+        <td>Returned by LemonSqueezy during validation and stored locally on your device</td>
+      </tr>
+    </table>
+
+    <p>We do not collect analytics, telemetry, crash reports, browsing history, page content, or any other personal or usage data.</p>
+
+    <h2>2. How We Use Your Data</h2>
+    <p>Data is used only as follows:</p>
+    <ul>
+      <li><strong>Highlights, notes, and settings</strong> — used solely to display your highlights and restore them when you revisit a page. This data never leaves your device.</li>
+      <li><strong>Pro license key</strong> — used solely to verify your subscription status with LemonSqueezy. It is never used for any other purpose.</li>
+      <li><strong>Customer name and email</strong> — displayed in the extension's settings panel so you can confirm which account is activated. Never used for marketing or any other purpose.</li>
+    </ul>
+
+    <h2>3. Data Storage</h2>
+    <p>All extension data is stored locally on your device using Chrome's <code>chrome.storage.local</code> API. This means:</p>
+    <ul>
+      <li>Data is stored in your browser's local storage and is accessible only to the MarkIt extension on your device.</li>
+      <li>Data is retained until you delete it or uninstall the extension.</li>
+      <li>No data is stored on our servers. We operate no servers or databases.</li>
+    </ul>
+    <p>Pro license validation results are cached locally and re-validated with LemonSqueezy every 7 days.</p>
+
+    <h2>4. Data Sharing and Third Parties</h2>
+    <p>We do not sell, rent, or share your data with any third party, with one exception:</p>
+
+    <div class="note">
+      <strong>LemonSqueezy (Pro subscribers only):</strong> When you enter a Pro license key, the extension sends that key to <a href="https://lemonsqueezy.com" target="_blank">LemonSqueezy</a>'s license validation API (<code>https://api.lemonsqueezy.com/v1/licenses/validate</code>) to confirm your subscription is active. LemonSqueezy is our payment processor. No other data is sent. LemonSqueezy's privacy policy is available at <a href="https://www.lemonsqueezy.com/privacy" target="_blank">lemonsqueezy.com/privacy</a>.
+    </div>
+
+    <p>Free-tier users generate zero network requests. The extension operates entirely offline for non-Pro users.</p>
+
+    <h2>5. Permissions</h2>
+    <p>The extension requests the following browser permissions:</p>
+    <ul>
+      <li><strong>storage</strong> — to save your highlights and settings locally on your device.</li>
+      <li><strong>activeTab</strong> — to read and highlight selected text on the page you are currently viewing. Page content is processed locally and never transmitted.</li>
+      <li><strong>contextMenus</strong> — to add a "Highlight" option to the right-click context menu.</li>
+    </ul>
+    <p>No broad host permissions are requested beyond what is required for content scripts to function on pages you visit.</p>
+
+    <h2>6. Your Rights and Data Control</h2>
+    <p>You have full control over your data at all times:</p>
+    <ul>
+      <li><strong>View:</strong> All stored highlights are visible within the extension popup and settings page.</li>
+      <li><strong>Export:</strong> Pro users can export all highlights as JSON or CSV from the Settings page.</li>
+      <li><strong>Delete:</strong> You can delete individual highlights, all highlights on a specific page, or all highlights entirely from the Settings page.</li>
+      <li><strong>Deactivate Pro:</strong> You can remove your license key at any time from Settings, which clears all locally stored license data.</li>
+      <li><strong>Uninstall:</strong> Uninstalling the extension permanently and immediately removes all locally stored data from your device.</li>
+    </ul>
+
+    <h2>7. Children's Privacy</h2>
+    <p>MarkIt does not knowingly collect any information from anyone, including children under 13. Because we collect no personal data, the extension is safe for all ages.</p>
+
+    <h2>8. Changes to This Policy</h2>
+    <p>If this policy is updated, the revised version will be posted on this page with an updated date. Continued use of the extension after changes are posted constitutes acceptance of the updated policy.</p>
+
+    <h2>9. Contact</h2>
+    <p>If you have questions about this privacy policy, please open an issue on our GitHub repository.</p>
+
+    <footer>
+      <p>MarkIt — Private Web Highlighter &middot; v1.0.0</p>
+    </footer>
+  </div>
+</body>
+</html>
